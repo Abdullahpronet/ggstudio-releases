@@ -12,6 +12,7 @@ Get GG Studio (Monthly, Yearly or Lifetime): https://proq8er.gumroad.com/l/ggstu
 
 | Version | Date | Installer | Notes |
 |---|---|---|---|
+| 0.10.12 | 2026-12-02 | [GG-Studio-Setup-0.10.12.exe](releases/0.10.12/GG-Studio-Setup-0.10.12.exe) | [What's new](releases/0.10.12/NOTES.md): GG Booster sliders like Visual Enhancer, NR Preset, engine v27.5 |
 | 0.10.11 | 2026-11-28 | [GG-Studio-Setup-0.10.11.exe](releases/0.10.11/GG-Studio-Setup-0.10.11.exe) | [What's new](releases/0.10.11/NOTES.md): GG Booster live preview keeps its error visible; Premiere 2027 clip reading |
 | 0.10.10 | 2026-11-14 | [GG-Studio-Setup-0.10.10.exe](releases/0.10.10/GG-Studio-Setup-0.10.10.exe) | [What's new](releases/0.10.10/NOTES.md): GG Booster crash fix (live preview pauses, retry after driver reset) |
 | 0.10.9 | 2026-11-14 | [GG-Studio-Setup-0.10.9.exe](releases/0.10.9/GG-Studio-Setup-0.10.9.exe) | [What's new](releases/0.10.9/NOTES.md): big GG Studio Preview panel with zoom |

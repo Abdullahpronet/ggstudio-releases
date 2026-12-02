@@ -1,30 +1,31 @@
 {
-  "version": "0.10.11",
-  "date": "2026-11-28",
+  "version": "0.10.12",
+  "date": "2026-12-02",
   "notes": [
-    "DLSS 5 GG Booster: if the live preview can't show your clip, the reason now stays on screen.",
-    "Premiere Pro 2027: sturdier reading of the selected clip for GG Booster."
+    "DLSS 5 GG Booster sliders now show and step like Visual Enhancer (1.05, 0.90...), plus the new NR Preset (A / B).",
+    "GG Booster engine v27.5: Help shows your engine version and GG Studio uses the newest one you install.",
+    "Updates now retry over IPv4 when a network's IPv6 is broken."
   ],
   "zxp": {
-    "url": "https://raw.githubusercontent.com/Abdullahpronet/ggstudio-releases/main/releases/0.10.11/GG-Studio-0.10.11.zxp",
-    "sha256": "2c5ac45462df3fba80aea63085bb20ac66706d2f623bdbf743e0a1e8332ff726",
-    "size": 54594338
+    "url": "https://raw.githubusercontent.com/Abdullahpronet/ggstudio-releases/main/releases/0.10.12/GG-Studio-0.10.12.zxp",
+    "sha256": "3601345a400d12f78ee7dec09aa133d40879d8b64b9698199ddddd405706c44a",
+    "size": 54595029
   },
   "variants": {
     "aeft": {
-      "url": "https://raw.githubusercontent.com/Abdullahpronet/ggstudio-releases/main/releases/0.10.11/GG-Studio-0.10.11-aeft.zip",
-      "sha256": "feed9e185fca01a83605527af594c85865da4feebdd68d7705ac097cc8382abf",
-      "size": 36853
+      "url": "https://raw.githubusercontent.com/Abdullahpronet/ggstudio-releases/main/releases/0.10.12/GG-Studio-0.10.12-aeft.zip",
+      "sha256": "c21fdb634ec4a9ed6c1f25cb68b4ffc157edcc238f12d92dcd96453872cfe37e",
+      "size": 36860
     },
     "ppro": {
-      "url": "https://raw.githubusercontent.com/Abdullahpronet/ggstudio-releases/main/releases/0.10.11/GG-Studio-0.10.11-ppro.zip",
-      "sha256": "0276090a26de023ae22900cbf78ee21dd29e546dc933769e4ca664ce75d78973",
-      "size": 36849
+      "url": "https://raw.githubusercontent.com/Abdullahpronet/ggstudio-releases/main/releases/0.10.12/GG-Studio-0.10.12-ppro.zip",
+      "sha256": "e1e1955a8293e35e138ee98c2b5e96a08a52febbcca993804902b34c69676e22",
+      "size": 36840
     }
   },
   "installer": {
-    "url": "https://raw.githubusercontent.com/Abdullahpronet/ggstudio-releases/main/releases/0.10.11/GG-Studio-Setup-0.10.11.exe",
-    "sha256": "6f3c480b65ccb6fc9418b17a1a58d0c3071c6559f6b2742e628eff0bcebb2022"
+    "url": "https://raw.githubusercontent.com/Abdullahpronet/ggstudio-releases/main/releases/0.10.12/GG-Studio-Setup-0.10.12.exe",
+    "sha256": "98fbf0d75511873fe936169600fc4c480a67987e03c4d0da9c19a1387a15cdff"
   },
   "minAE": "22.0",
   "demoServer": "https://gg-studio-demo.abdullahproq8.workers.dev"
