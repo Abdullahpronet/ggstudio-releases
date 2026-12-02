@@ -1,0 +1,9 @@
+{
+  "version": 27.5,
+  "tag": "v27.5",
+  "name": "Visual.Enhancer.v27.5.zip",
+  "url": "https://github.com/Merserk/dlss5-visual-enhancer/releases/download/v27.5/Visual.Enhancer.v27.5.zip",
+  "size": 790356165,
+  "sha256": "45907fa5bc39356426363fec88423b26c3e57c9f242c5d9338035da6ba5474d7",
+  "note": "GG Booster engine = Visual Enhancer by Merserk, downloaded unchanged from his official GitHub release. Panels from 0.10.13 offer 'Update engine' when the installed one is older."
+}
